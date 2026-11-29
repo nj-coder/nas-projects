@@ -1,6 +1,6 @@
 # Lott Lab Learnings
 
-Generated: 2026-11-28T20:01:05.294337+00:00
+Generated: 2026-11-29T06:00:25.249180+00:00
 Algorithm: `odds-gated-coverage-v6`
 
 This file is generated deterministically from verified draw history and settled selected-vs-control results. Do not hand-edit the machine block.
@@ -66,7 +66,7 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 {
   "algorithm_version": "odds-gated-coverage-v6",
   "format_version": 1,
-  "generated_at": "2026-11-28T20:01:05.294337+00:00",
+  "generated_at": "2026-11-29T06:00:25.249180+00:00",
   "history_limit_per_product": 200,
   "products": {
     "MondayWednesdayFridayLotto": {
@@ -7502,8 +7502,8 @@ Historical frequency is descriptive, not a promise of predictability. The planne
         "recommended_model_weight_cap": 0.05,
         "walk_forward": {
           "confidence_95": {
-            "lower": -0.38961,
-            "upper": 0.23438
+            "lower": -0.3813,
+            "upper": 0.225
           },
           "fold_count": 60,
           "mean_match_delta": -0.07292,
@@ -8516,6 +8516,6 @@ Historical frequency is descriptive, not a promise of predictability. The planne
       "product_name": "Saturday Lotto"
     }
   },
-  "snapshot_hash": "316d320b5f8f632b33bd3e58ac338f6c3b0a4ad1b03af635dc676bcdf2d2e046"
+  "snapshot_hash": "c083ef608a24a15e84bb1f8023ceceef96104bfe016b5dbb0a19a4d7b3d1284d"
 }
 LOTT_LAB_LEARNING_JSON -->
