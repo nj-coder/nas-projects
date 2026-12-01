@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T06:02:28+1100",
+  "last_updated": "2026-12-01T15:02:23+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -869,9 +869,9 @@
           "current_base_price": 189.0,
           "fulfillment_cost": 15.0,
           "current_total_price": 204.0,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 204.0,
-          "last_available_date": "2026-11-29"
+          "last_available_date": "2026-12-01"
         },
         {
           "source_id": "toypark",
@@ -881,9 +881,9 @@
           "current_base_price": 199.75,
           "fulfillment_cost": 0,
           "current_total_price": 199.75,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 199.75,
-          "last_available_date": "2026-11-29"
+          "last_available_date": "2026-12-01"
         }
       ],
       "price_history": [
@@ -3279,7 +3279,7 @@
           "fulfillment_type": "delivery",
           "current_base_price": 749.0,
           "fulfillment_cost": 0,
-          "status": "available",
+          "status": "unknown",
           "current_total_price": 749.0,
           "last_known_price": 749.0,
           "last_available_date": "2026-12-01"
