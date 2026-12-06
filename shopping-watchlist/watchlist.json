@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T15:01:15+1100",
+  "last_updated": "2026-12-07T06:01:21+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -17,7 +17,7 @@
           "current_total_price": 8.5,
           "status": "available",
           "last_known_price": 8.5,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         },
         {
           "source_id": "woolworths",
@@ -29,7 +29,7 @@
           "current_total_price": 8.5,
           "status": "available",
           "last_known_price": 8.5,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         }
       ],
       "price_history": [
@@ -865,6 +865,11 @@
           "date": "2026-12-06",
           "coles": 8.5,
           "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-07",
+          "coles": 8.5,
+          "woolworths": 8.5
         }
       ]
     },
@@ -884,7 +889,7 @@
           "current_total_price": 149.95,
           "status": "available",
           "last_known_price": 149.95,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         },
         {
           "source_id": "thelittlebunny",
@@ -896,7 +901,7 @@
           "current_total_price": 204.0,
           "status": "available",
           "last_known_price": 204.0,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         },
         {
           "source_id": "toypark",
@@ -908,7 +913,7 @@
           "current_total_price": 199.75,
           "status": "available",
           "last_known_price": 199.75,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         }
       ],
       "price_history": [
@@ -1989,6 +1994,12 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 199.75
+        },
+        {
+          "date": "2026-12-07",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 199.75
         }
       ]
     },
@@ -2690,6 +2701,10 @@
         {
           "date": "2026-12-06",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-07",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -2708,7 +2723,7 @@
           "current_total_price": 6.9,
           "status": "available",
           "last_known_price": 6.9,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         },
         {
           "source_id": "woolworths",
@@ -2720,7 +2735,7 @@
           "current_total_price": 5.2,
           "status": "available",
           "last_known_price": 5.2,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         }
       ],
       "date_added": "2026-08-01",
@@ -3364,6 +3379,11 @@
           "date": "2026-12-06",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-07",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -3382,7 +3402,7 @@
           "status": "available",
           "current_total_price": 749.0,
           "last_known_price": 749.0,
-          "last_available_date": "2026-12-06"
+          "last_available_date": "2026-12-07"
         }
       ],
       "date_added": "2026-10-08",
@@ -3625,6 +3645,10 @@
         },
         {
           "date": "2026-12-06",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-07",
           "milkcan": 749.0
         }
       ]
