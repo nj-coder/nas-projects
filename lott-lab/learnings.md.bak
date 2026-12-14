@@ -1,6 +1,6 @@
 # Lott Lab Learnings
 
-Generated: 2026-12-13T06:00:44.659337+00:00
+Generated: 2026-12-13T20:00:34.579725+00:00
 Algorithm: `odds-gated-coverage-v6`
 
 This file is generated deterministically from verified draw history and settled selected-vs-control results. Do not hand-edit the machine block.
@@ -9,12 +9,12 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 
 ## Set for Life (`SetForLife`)
 
-- Verified draws retained: 200 (2026-05-27 to 2026-12-12).
-- Full-history positive deviations: 27 (45 observed; 31.818 expected), 22 (40 observed; 31.818 expected), 24 (40 observed; 31.818 expected), 7 (39 observed; 31.818 expected), 35 (38 observed; 31.818 expected), 36 (38 observed; 31.818 expected), 33 (37 observed; 31.818 expected), 41 (37 observed; 31.818 expected).
-- Latest 20 draws positive deviations: 22 (9 observed; 3.182 expected), 4 (7 observed; 3.182 expected), 26 (6 observed; 3.182 expected), 6 (5 observed; 3.182 expected), 18 (5 observed; 3.182 expected), 19 (5 observed; 3.182 expected), 20 (5 observed; 3.182 expected), 25 (5 observed; 3.182 expected).
-- Largest recent upward occurrence shifts: 4 (2 in the previous window to 7 in the latest window), 22 (4 in the previous window to 9 in the latest window), 6 (1 in the previous window to 5 in the latest window), 26 (2 in the previous window to 6 in the latest window), 16 (1 in the previous window to 4 in the latest window), 25 (2 in the previous window to 5 in the latest window), 42 (1 in the previous window to 4 in the latest window), 20 (3 in the previous window to 5 in the latest window).
-- Live selected-vs-control evidence: weakened; 139 draws; mean match delta 0.15827; recommended weight 0.05.
-- Live monetary control: selected A$1596.10 versus uniform control A$1707.70; delta A$-111.60; weakened.
+- Verified draws retained: 200 (2026-05-28 to 2026-12-13).
+- Full-history positive deviations: 27 (45 observed; 31.818 expected), 24 (41 observed; 31.818 expected), 22 (40 observed; 31.818 expected), 7 (39 observed; 31.818 expected), 36 (38 observed; 31.818 expected), 33 (37 observed; 31.818 expected), 35 (37 observed; 31.818 expected), 41 (37 observed; 31.818 expected).
+- Latest 20 draws positive deviations: 22 (8 observed; 3.182 expected), 4 (6 observed; 3.182 expected), 20 (6 observed; 3.182 expected), 26 (6 observed; 3.182 expected), 6 (5 observed; 3.182 expected), 18 (5 observed; 3.182 expected), 19 (5 observed; 3.182 expected), 24 (5 observed; 3.182 expected).
+- Largest recent upward occurrence shifts: 6 (1 in the previous window to 5 in the latest window), 26 (2 in the previous window to 6 in the latest window), 42 (1 in the previous window to 5 in the latest window), 4 (3 in the previous window to 6 in the latest window), 16 (1 in the previous window to 4 in the latest window), 20 (3 in the previous window to 6 in the latest window), 22 (5 in the previous window to 8 in the latest window), 25 (2 in the previous window to 5 in the latest window).
+- Live selected-vs-control evidence: weakened; 140 draws; mean match delta 0.15; recommended weight 0.05.
+- Live monetary control: selected A$1596.10 versus uniform control A$1731.60; delta A$-135.50; weakened.
 - Walk-forward evidence: not_proven; 60 folds; mean match delta 0.18854; recommended weight 0.25.
 - Next-plan action: cap historical weighting at 0.05; retain diversified uniform controls for comparison.
 
@@ -66,7 +66,7 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 {
   "algorithm_version": "odds-gated-coverage-v6",
   "format_version": 1,
-  "generated_at": "2026-12-13T06:00:44.659337+00:00",
+  "generated_at": "2026-12-13T20:00:34.579725+00:00",
   "history_limit_per_product": 200,
   "products": {
     "MondayWednesdayFridayLotto": {
@@ -4810,19 +4810,6 @@ Historical frequency is descriptive, not a promise of predictability. The planne
     "SetForLife": {
       "draws": [
         {
-          "draw_date": "2026-05-27",
-          "draw_number": 3947,
-          "winning_numbers": [
-            43,
-            29,
-            38,
-            16,
-            35,
-            39,
-            5
-          ]
-        },
-        {
           "draw_date": "2026-05-28",
           "draw_number": 3948,
           "winning_numbers": [
@@ -7408,14 +7395,27 @@ Historical frequency is descriptive, not a promise of predictability. The planne
             22,
             35
           ]
+        },
+        {
+          "draw_date": "2026-12-13",
+          "draw_number": 4147,
+          "winning_numbers": [
+            42,
+            24,
+            34,
+            20,
+            21,
+            19,
+            5
+          ]
         }
       ],
       "frequency": {
         "descriptive_only": "Occurrences and shifts describe retained verified draws; they do not change the mathematical probability of an independent future draw.",
         "draw_count": 200,
         "expected_count_per_number": 31.818,
-        "history_end": "2026-12-12",
-        "history_start": "2026-05-27",
+        "history_end": "2026-12-13",
+        "history_start": "2026-05-28",
         "largest_positive_full_history_deviations": [
           {
             "count": 45,
@@ -7424,28 +7424,22 @@ Historical frequency is descriptive, not a promise of predictability. The planne
             "number": 27
           },
           {
+            "count": 41,
+            "deviation": 9.182,
+            "expected": 31.818,
+            "number": 24
+          },
+          {
             "count": 40,
             "deviation": 8.182,
             "expected": 31.818,
             "number": 22
           },
           {
-            "count": 40,
-            "deviation": 8.182,
-            "expected": 31.818,
-            "number": 24
-          },
-          {
             "count": 39,
             "deviation": 7.182,
             "expected": 31.818,
             "number": 7
-          },
-          {
-            "count": 38,
-            "deviation": 6.182,
-            "expected": 31.818,
-            "number": 35
           },
           {
             "count": 38,
@@ -7463,21 +7457,33 @@ Historical frequency is descriptive, not a promise of predictability. The planne
             "count": 37,
             "deviation": 5.182,
             "expected": 31.818,
+            "number": 35
+          },
+          {
+            "count": 37,
+            "deviation": 5.182,
+            "expected": 31.818,
             "number": 41
           }
         ],
         "largest_positive_recent_deviations": [
           {
-            "count": 9,
-            "deviation": 5.818,
+            "count": 8,
+            "deviation": 4.818,
             "expected": 3.182,
             "number": 22
           },
           {
-            "count": 7,
-            "deviation": 3.818,
+            "count": 6,
+            "deviation": 2.818,
             "expected": 3.182,
             "number": 4
+          },
+          {
+            "count": 6,
+            "deviation": 2.818,
+            "expected": 3.182,
+            "number": 20
           },
           {
             "count": 6,
@@ -7507,28 +7513,10 @@ Historical frequency is descriptive, not a promise of predictability. The planne
             "count": 5,
             "deviation": 1.818,
             "expected": 3.182,
-            "number": 20
-          },
-          {
-            "count": 5,
-            "deviation": 1.818,
-            "expected": 3.182,
-            "number": 25
+            "number": 24
           }
         ],
         "largest_recent_upward_shifts": [
-          {
-            "number": 4,
-            "occurrences_per_draw_change": 0.25,
-            "previous_count": 2,
-            "recent_count": 7
-          },
-          {
-            "number": 22,
-            "occurrences_per_draw_change": 0.25,
-            "previous_count": 4,
-            "recent_count": 9
-          },
           {
             "number": 6,
             "occurrences_per_draw_change": 0.2,
@@ -7542,27 +7530,39 @@ Historical frequency is descriptive, not a promise of predictability. The planne
             "recent_count": 6
           },
           {
+            "number": 42,
+            "occurrences_per_draw_change": 0.2,
+            "previous_count": 1,
+            "recent_count": 5
+          },
+          {
+            "number": 4,
+            "occurrences_per_draw_change": 0.15,
+            "previous_count": 3,
+            "recent_count": 6
+          },
+          {
             "number": 16,
             "occurrences_per_draw_change": 0.15,
             "previous_count": 1,
             "recent_count": 4
           },
           {
+            "number": 20,
+            "occurrences_per_draw_change": 0.15,
+            "previous_count": 3,
+            "recent_count": 6
+          },
+          {
+            "number": 22,
+            "occurrences_per_draw_change": 0.15,
+            "previous_count": 5,
+            "recent_count": 8
+          },
+          {
             "number": 25,
             "occurrences_per_draw_change": 0.15,
             "previous_count": 2,
-            "recent_count": 5
-          },
-          {
-            "number": 42,
-            "occurrences_per_draw_change": 0.15,
-            "previous_count": 1,
-            "recent_count": 4
-          },
-          {
-            "number": 20,
-            "occurrences_per_draw_change": 0.1,
-            "previous_count": 3,
             "recent_count": 5
           }
         ],
@@ -7574,53 +7574,53 @@ Historical frequency is descriptive, not a promise of predictability. The planne
         "live_control": {
           "bootstrap_resamples": 4000,
           "confidence_95": {
-            "lower": -0.81295,
-            "upper": 1.17302
+            "lower": -0.84286,
+            "upper": 1.13589
           },
-          "control_matches": 8054,
+          "control_matches": 8090,
           "controlling_gate": "financial_return",
-          "evaluated_draws": 139,
-          "evaluated_lines": 7252,
+          "evaluated_draws": 140,
+          "evaluated_lines": 7280,
           "financial_performance": {
             "bootstrap_resamples": 4000,
             "confidence_95": {
-              "lower": -3.56395,
-              "upper": 1.9749
+              "lower": -3.69894,
+              "upper": 1.79223
             },
-            "control_return_amount": 1707.7,
-            "evaluated_draws": 139,
-            "evaluated_lines": 7252,
+            "control_return_amount": 1731.6,
+            "evaluated_draws": 140,
+            "evaluated_lines": 7280,
             "interval_method": "deterministic-paired-bootstrap-percentile",
-            "mean_return_delta": -0.80288,
+            "mean_return_delta": -0.96786,
             "model_weight": 0.05,
             "reason": "historical weighting trails controls but the result is not conclusive",
-            "return_delta": -111.6,
-            "sample_count": 139,
+            "return_delta": -135.5,
+            "sample_count": 140,
             "selected_return_amount": 1596.1,
-            "standard_error": 1.41695,
+            "standard_error": 1.41643,
             "status": "weakened"
           },
           "interval_method": "deterministic-paired-bootstrap-percentile",
           "match_performance": {
             "bootstrap_resamples": 4000,
             "confidence_95": {
-              "lower": -0.81295,
-              "upper": 1.17302
+              "lower": -0.84286,
+              "upper": 1.13589
             },
             "interval_method": "deterministic-paired-bootstrap-percentile",
-            "mean_match_delta": 0.15827,
+            "mean_match_delta": 0.15,
             "model_weight": 0.25,
             "reason": "historical weighting has not established an out-of-sample advantage",
-            "sample_count": 139,
-            "standard_error": 0.50596,
+            "sample_count": 140,
+            "standard_error": 0.5024,
             "status": "not_proven"
           },
-          "mean_match_delta": 0.15827,
+          "mean_match_delta": 0.15,
           "model_weight": 0.05,
           "reason": "financial_return is the stricter live-control gate; matches: historical weighting has not established an out-of-sample advantage; returns: historical weighting trails controls but the result is not conclusive",
-          "sample_count": 139,
-          "selected_matches": 8076,
-          "standard_error": 0.50596,
+          "sample_count": 140,
+          "selected_matches": 8111,
+          "standard_error": 0.5024,
           "status": "weakened"
         },
         "recommended_model_weight_cap": 0.05,
@@ -8664,6 +8664,6 @@ Historical frequency is descriptive, not a promise of predictability. The planne
       "product_name": "Saturday Lotto"
     }
   },
-  "snapshot_hash": "1be0a50b69727863479c4e1c279da68bb5871055400e84044694c7a9a38269f0"
+  "snapshot_hash": "4258c75de397d638777722e22a2070e05fb28ddaef64ffef5eba2cdee276369d"
 }
 LOTT_LAB_LEARNING_JSON -->

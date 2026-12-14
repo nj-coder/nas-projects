@@ -1,6 +1,6 @@
 # Lott Lab Learnings
 
-Generated: 2026-12-13T20:00:34.579725+00:00
+Generated: 2026-12-14T06:01:25.770716+00:00
 Algorithm: `odds-gated-coverage-v6`
 
 This file is generated deterministically from verified draw history and settled selected-vs-control results. Do not hand-edit the machine block.
@@ -15,7 +15,7 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 - Largest recent upward occurrence shifts: 6 (1 in the previous window to 5 in the latest window), 26 (2 in the previous window to 6 in the latest window), 42 (1 in the previous window to 5 in the latest window), 4 (3 in the previous window to 6 in the latest window), 16 (1 in the previous window to 4 in the latest window), 20 (3 in the previous window to 6 in the latest window), 22 (5 in the previous window to 8 in the latest window), 25 (2 in the previous window to 5 in the latest window).
 - Live selected-vs-control evidence: weakened; 140 draws; mean match delta 0.15; recommended weight 0.05.
 - Live monetary control: selected A$1596.10 versus uniform control A$1731.60; delta A$-135.50; weakened.
-- Walk-forward evidence: not_proven; 60 folds; mean match delta 0.18854; recommended weight 0.25.
+- Walk-forward evidence: not_proven; 60 folds; mean match delta 0.19687; recommended weight 0.25.
 - Next-plan action: cap historical weighting at 0.05; retain diversified uniform controls for comparison.
 
 ## Weekday Windfall (`MondayWednesdayFridayLotto`)
@@ -26,7 +26,7 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 - Largest recent upward occurrence shifts: 16 (3 in the previous window to 8 in the latest window), 26 (0 in the previous window to 4 in the latest window), 3 (1 in the previous window to 4 in the latest window), 35 (2 in the previous window to 5 in the latest window), 5 (1 in the previous window to 3 in the latest window), 9 (1 in the previous window to 3 in the latest window), 11 (1 in the previous window to 3 in the latest window), 17 (2 in the previous window to 4 in the latest window).
 - Live selected-vs-control evidence: weakened; 24 draws; mean match delta 0.5; recommended weight 0.05.
 - Live monetary control: selected A$135.95 versus uniform control A$232.20; delta A$-96.25; weakened.
-- Walk-forward evidence: weakened; 60 folds; mean match delta -0.15625; recommended weight 0.15.
+- Walk-forward evidence: weakened; 60 folds; mean match delta -0.14375; recommended weight 0.15.
 - Next-plan action: cap historical weighting at 0.05; retain diversified uniform controls for comparison.
 
 ## Oz Lotto (`OzLotto`)
@@ -66,7 +66,7 @@ Historical frequency is descriptive, not a promise of predictability. The planne
 {
   "algorithm_version": "odds-gated-coverage-v6",
   "format_version": 1,
-  "generated_at": "2026-12-13T20:00:34.579725+00:00",
+  "generated_at": "2026-12-14T06:01:25.770716+00:00",
   "history_limit_per_product": 200,
   "products": {
     "MondayWednesdayFridayLotto": {
@@ -2640,11 +2640,11 @@ Historical frequency is descriptive, not a promise of predictability. The planne
         "recommended_model_weight_cap": 0.05,
         "walk_forward": {
           "confidence_95": {
-            "lower": -0.42091,
-            "upper": 0.11359
+            "lower": -0.41982,
+            "upper": 0.12919
           },
           "fold_count": 60,
-          "mean_match_delta": -0.15625,
+          "mean_match_delta": -0.14375,
           "method": "rolling-origin-next-draw-repeated-uniform-controls",
           "model_weight": 0.15,
           "reason": "historical weighting trails controls but the result is not conclusive",
@@ -7626,11 +7626,11 @@ Historical frequency is descriptive, not a promise of predictability. The planne
         "recommended_model_weight_cap": 0.05,
         "walk_forward": {
           "confidence_95": {
-            "lower": -0.11773,
-            "upper": 0.48438
+            "lower": -0.07083,
+            "upper": 0.45937
           },
           "fold_count": 60,
-          "mean_match_delta": 0.18854,
+          "mean_match_delta": 0.19687,
           "method": "rolling-origin-next-draw-repeated-uniform-controls",
           "model_weight": 0.25,
           "reason": "historical weighting has not established an out-of-sample advantage",
@@ -8664,6 +8664,6 @@ Historical frequency is descriptive, not a promise of predictability. The planne
       "product_name": "Saturday Lotto"
     }
   },
-  "snapshot_hash": "4258c75de397d638777722e22a2070e05fb28ddaef64ffef5eba2cdee276369d"
+  "snapshot_hash": "61d5853a6c9d4908d67cf7702cf60c3885eac80a92ce37fd4ee35feaf3f28931"
 }
 LOTT_LAB_LEARNING_JSON -->
