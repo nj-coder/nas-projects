@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T15:03:17+1100",
+  "last_updated": "2026-12-18T06:03:40+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -15,9 +15,9 @@
           "current_base_price": 6.5,
           "fulfillment_cost": 0,
           "current_total_price": 6.5,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 6.5,
-          "last_available_date": "2026-12-17"
+          "last_available_date": "2026-12-18"
         },
         {
           "source_id": "woolworths",
@@ -918,6 +918,11 @@
         },
         {
           "date": "2026-12-17",
+          "coles": 6.5,
+          "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-18",
           "coles": 6.5,
           "woolworths": 8.5
         }
@@ -2110,6 +2115,12 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 235.0
+        },
+        {
+          "date": "2026-12-18",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 235.0
         }
       ]
     },
@@ -2855,6 +2866,10 @@
         {
           "date": "2026-12-17",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-18",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -2871,9 +2886,9 @@
           "current_base_price": 6.9,
           "fulfillment_cost": 0,
           "current_total_price": 6.9,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 6.9,
-          "last_available_date": "2026-12-17"
+          "last_available_date": "2026-12-18"
         },
         {
           "source_id": "woolworths",
@@ -3584,6 +3599,11 @@
           "date": "2026-12-17",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-18",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -3889,6 +3909,10 @@
         },
         {
           "date": "2026-12-17",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-18",
           "milkcan": 749.0
         }
       ]
