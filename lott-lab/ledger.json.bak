@@ -1513129,6 +1513129,2204 @@
         }
       ],
       "unspent": 5.4
+    },
+    {
+      "algorithm_version": "odds-gated-coverage-v6",
+      "allocation": {
+        "estimated_any_prize_probability": 0.6814631279,
+        "estimated_division_one_probability": 3.677243e-06,
+        "independence_note": "Probability estimates assume independent line-draw exposures. Portfolio overlap limits reduce correlation but do not make this assumption exact.",
+        "line_draw_exposures": 52,
+        "max_product_budget_share": 0.5,
+        "max_product_spend": 25.0,
+        "objective": "Maximize estimated probability of any prize subject to the per-product research-spend cap; break ties by division-one probability, line-draw exposures, then spend.",
+        "odds_sources": {
+          "any_prize": "https://www.thelott.com/content/dam/projects/the-lott/responsibleplay/ALL_Responsible-Play-Brochure-English_May-2024.pdf",
+          "any_prize_source_date": "2024-05",
+          "division_one": "https://help.thelott.com/hc/en-us/articles/35525459564441-What-are-the-odds-of-each-game"
+        },
+        "package_counts": {
+          "SetForLife": 2,
+          "TattsLotto": 4
+        },
+        "products": {
+          "SetForLife": {
+            "any_prize_odds_per_line_draw": 50,
+            "any_prize_probability_per_package_independence_estimate": 0.2463580585,
+            "cost_basis": "configured virtual package assumption",
+            "covered_draws_per_line": 7,
+            "division_one_odds_per_line_draw": 38320568,
+            "division_one_probability_per_package_independence_estimate": 3.65339e-07,
+            "line_draw_exposures": 14,
+            "line_draw_exposures_per_dollar": 1.4,
+            "lines_per_package": 2,
+            "package_cost": 10.0,
+            "product_id": "SetForLife"
+          },
+          "TattsLotto": {
+            "any_prize_odds_per_line_draw": 42,
+            "any_prize_probability_per_package_independence_estimate": 0.134618916,
+            "cost_basis": "configured virtual package assumption",
+            "covered_draws_per_line": 1,
+            "division_one_odds_per_line_draw": 8145060,
+            "division_one_probability_per_package_independence_estimate": 7.36643e-07,
+            "line_draw_exposures": 6,
+            "line_draw_exposures_per_dollar": 1.071429,
+            "lines_per_package": 6,
+            "package_cost": 5.6,
+            "product_id": "TattsLotto"
+          }
+        },
+        "risk_control_note": "The budget is a ceiling. Money remains unspent when eligible packages would breach the per-product research-spend cap.",
+        "spent": 42.4,
+        "unspent": 7.6
+      },
+      "budget": 50.0,
+      "candidate_products": [
+        "TattsLotto",
+        "SetForLife"
+      ],
+      "control_return_amount": 0.0,
+      "coverage_by_product": {
+        "SetForLife": {
+          "control": {
+            "average_pairwise_main_overlap": 0.0,
+            "covered_draws_per_line": 7,
+            "duplicate_line_count": 0,
+            "effective_line_draw_exposures": 28,
+            "line_count": 4,
+            "max_pairwise_main_overlap": 0,
+            "repeated_three_number_subsets": 0,
+            "total_three_number_subsets": 140,
+            "unique_line_count": 4,
+            "unique_three_number_subsets": 140
+          },
+          "selected": {
+            "average_pairwise_main_overlap": 0.0,
+            "covered_draws_per_line": 7,
+            "duplicate_line_count": 0,
+            "effective_line_draw_exposures": 28,
+            "line_count": 4,
+            "max_pairwise_main_overlap": 0,
+            "repeated_three_number_subsets": 0,
+            "total_three_number_subsets": 140,
+            "unique_line_count": 4,
+            "unique_three_number_subsets": 140
+          }
+        },
+        "TattsLotto": {
+          "control": {
+            "average_pairwise_main_overlap": 0.6594,
+            "covered_draws_per_line": 1,
+            "duplicate_line_count": 0,
+            "effective_line_draw_exposures": 24,
+            "line_count": 24,
+            "max_pairwise_main_overlap": 2,
+            "repeated_three_number_subsets": 0,
+            "total_three_number_subsets": 480,
+            "unique_line_count": 24,
+            "unique_three_number_subsets": 480
+          },
+          "selected": {
+            "average_pairwise_main_overlap": 0.6775,
+            "covered_draws_per_line": 1,
+            "duplicate_line_count": 0,
+            "effective_line_draw_exposures": 24,
+            "line_count": 24,
+            "max_pairwise_main_overlap": 2,
+            "repeated_three_number_subsets": 0,
+            "total_three_number_subsets": 480,
+            "unique_line_count": 24,
+            "unique_three_number_subsets": 480
+          }
+        }
+      },
+      "created_at": "2026-12-19T06:00:58.542713+00:00",
+      "date": "2026-12-19",
+      "history_draw_counts": {
+        "SetForLife": 200,
+        "TattsLotto": 66
+      },
+      "learning_snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978",
+      "learnings_path": "/opt/data/projects/lott-lab/learnings.md",
+      "loss_amount": 42.4,
+      "max_loss_amount": 42.4,
+      "plan_seed": "fc6e8f138489cf0a0b827bfe83be15fa",
+      "profit_loss": -42.4,
+      "results": [],
+      "return_amount": 0.0,
+      "round_id": "2026-12-19-0147",
+      "spent": 42.4,
+      "status": "planned",
+      "tickets": [
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                5,
+                10,
+                19,
+                27,
+                38,
+                43
+              ],
+              "main": [
+                4,
+                10,
+                19,
+                29,
+                32,
+                41
+              ]
+            },
+            {
+              "control_main": [
+                12,
+                16,
+                29,
+                30,
+                33,
+                39
+              ],
+              "main": [
+                3,
+                13,
+                14,
+                31,
+                36,
+                44
+              ]
+            },
+            {
+              "control_main": [
+                13,
+                18,
+                20,
+                28,
+                31,
+                36
+              ],
+              "main": [
+                2,
+                6,
+                22,
+                27,
+                37,
+                42
+              ]
+            },
+            {
+              "control_main": [
+                3,
+                8,
+                17,
+                26,
+                42,
+                45
+              ],
+              "main": [
+                9,
+                11,
+                18,
+                26,
+                30,
+                43
+              ]
+            },
+            {
+              "control_main": [
+                1,
+                2,
+                9,
+                11,
+                23,
+                34
+              ],
+              "main": [
+                5,
+                8,
+                21,
+                28,
+                33,
+                45
+              ]
+            },
+            {
+              "control_main": [
+                6,
+                15,
+                21,
+                22,
+                24,
+                40
+              ],
+              "main": [
+                1,
+                20,
+                23,
+                24,
+                34,
+                40
+              ]
+            }
+          ],
+          "product_id": "TattsLotto",
+          "product_name": "Saturday Lotto",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                33,
+                32,
+                3,
+                10,
+                13
+              ],
+              "overdue_numbers": [
+                34,
+                37,
+                21,
+                12,
+                26
+              ],
+              "sum_range": {
+                "average": 136.2,
+                "max": 189,
+                "min": 56
+              },
+              "top_pairs": [
+                "17-33",
+                "2-13",
+                "13-31",
+                "31-40",
+                "10-32"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.6594,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.6775,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 66,
+            "history_end": "2026-12-12",
+            "history_start": "2025-09-13",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -3.5,
+                  "upper": 0.1
+                },
+                "control_matches": 219,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 10,
+                "evaluated_lines": 264,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -7.37,
+                    "upper": 1.885
+                  },
+                  "control_return_amount": 60.7,
+                  "evaluated_draws": 10,
+                  "evaluated_lines": 264,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -2.125,
+                  "model_weight": 0.1,
+                  "reason": "needs 20 paired observations",
+                  "return_delta": -21.25,
+                  "sample_count": 10,
+                  "selected_return_amount": 39.45,
+                  "standard_error": 2.55207,
+                  "status": "collecting"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.5,
+                    "upper": 0.1
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": -1.8,
+                  "model_weight": 0.75,
+                  "reason": "needs 20 paired observations",
+                  "sample_count": 10,
+                  "standard_error": 0.96379,
+                  "status": "collecting"
+                },
+                "mean_match_delta": -1.8,
+                "model_weight": 0.1,
+                "reason": "financial_return is the stricter live-control gate; matches: needs 20 paired observations; returns: needs 20 paired observations",
+                "sample_count": 10,
+                "selected_matches": 201,
+                "standard_error": 0.96379,
+                "status": "collecting"
+              },
+              "model_weight": 0.1,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.1,
+                "retained_draw_count": 66,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 6.875,
+                "evaluated_control_lines": 4416,
+                "evaluated_lines": 276,
+                "first_target_draw_date": "2026-01-31",
+                "fold_count": 46,
+                "last_target_draw_date": "2026-12-12",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 5.3125,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.25,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-14",
+                    "training_draw_count": 61,
+                    "training_end_date": "2026-11-07"
+                  },
+                  {
+                    "control_main_matches": 5.0625,
+                    "control_main_matches_max": 7,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.1875,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-21",
+                    "training_draw_count": 62,
+                    "training_end_date": "2026-11-14"
+                  },
+                  {
+                    "control_main_matches": 4.875,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-28",
+                    "training_draw_count": 63,
+                    "training_end_date": "2026-11-21"
+                  },
+                  {
+                    "control_main_matches": 4.9375,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 5,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-05",
+                    "training_draw_count": 64,
+                    "training_end_date": "2026-11-28"
+                  },
+                  {
+                    "control_main_matches": 4.5625,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 3,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-12",
+                    "training_draw_count": 65,
+                    "training_end_date": "2026-12-05"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.07609,
+                    "upper": 0.53397
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.22826,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 46,
+                  "standard_error": 0.15536,
+                  "status": "not_proven"
+                },
+                "selected_wins": 7
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 4,
+            "package_index": 1,
+            "portfolio_line_offset": 0,
+            "seed_hash": "6614b88bbefd8df83012e15695310ec8fbb379ff98f69d320656672efe1c58ad",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-001-TattsLotto",
+          "valid_draw_count": 1,
+          "virtual_cost": 5.6
+        },
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                6,
+                7,
+                14,
+                16,
+                35,
+                37
+              ],
+              "main": [
+                7,
+                12,
+                17,
+                25,
+                34,
+                35
+              ]
+            },
+            {
+              "control_main": [
+                1,
+                4,
+                25,
+                32,
+                36,
+                41
+              ],
+              "main": [
+                4,
+                13,
+                16,
+                17,
+                38,
+                39
+              ]
+            },
+            {
+              "control_main": [
+                3,
+                24,
+                27,
+                30,
+                36,
+                44
+              ],
+              "main": [
+                1,
+                15,
+                26,
+                28,
+                32,
+                35
+              ]
+            },
+            {
+              "control_main": [
+                9,
+                18,
+                21,
+                29,
+                41,
+                43
+              ],
+              "main": [
+                10,
+                15,
+                16,
+                30,
+                31,
+                33
+              ]
+            },
+            {
+              "control_main": [
+                8,
+                10,
+                12,
+                25,
+                40,
+                44
+              ],
+              "main": [
+                9,
+                12,
+                13,
+                23,
+                41,
+                42
+              ]
+            },
+            {
+              "control_main": [
+                18,
+                23,
+                33,
+                35,
+                44,
+                45
+              ],
+              "main": [
+                3,
+                5,
+                20,
+                32,
+                38,
+                43
+              ]
+            }
+          ],
+          "product_id": "TattsLotto",
+          "product_name": "Saturday Lotto",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                33,
+                32,
+                3,
+                10,
+                13
+              ],
+              "overdue_numbers": [
+                34,
+                37,
+                21,
+                12,
+                26
+              ],
+              "sum_range": {
+                "average": 136.2,
+                "max": 189,
+                "min": 56
+              },
+              "top_pairs": [
+                "17-33",
+                "2-13",
+                "13-31",
+                "31-40",
+                "10-32"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.6594,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.6775,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 66,
+            "history_end": "2026-12-12",
+            "history_start": "2025-09-13",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -3.5,
+                  "upper": 0.1
+                },
+                "control_matches": 219,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 10,
+                "evaluated_lines": 264,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -7.37,
+                    "upper": 1.885
+                  },
+                  "control_return_amount": 60.7,
+                  "evaluated_draws": 10,
+                  "evaluated_lines": 264,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -2.125,
+                  "model_weight": 0.1,
+                  "reason": "needs 20 paired observations",
+                  "return_delta": -21.25,
+                  "sample_count": 10,
+                  "selected_return_amount": 39.45,
+                  "standard_error": 2.55207,
+                  "status": "collecting"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.5,
+                    "upper": 0.1
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": -1.8,
+                  "model_weight": 0.75,
+                  "reason": "needs 20 paired observations",
+                  "sample_count": 10,
+                  "standard_error": 0.96379,
+                  "status": "collecting"
+                },
+                "mean_match_delta": -1.8,
+                "model_weight": 0.1,
+                "reason": "financial_return is the stricter live-control gate; matches: needs 20 paired observations; returns: needs 20 paired observations",
+                "sample_count": 10,
+                "selected_matches": 201,
+                "standard_error": 0.96379,
+                "status": "collecting"
+              },
+              "model_weight": 0.1,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.1,
+                "retained_draw_count": 66,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 6.875,
+                "evaluated_control_lines": 4416,
+                "evaluated_lines": 276,
+                "first_target_draw_date": "2026-01-31",
+                "fold_count": 46,
+                "last_target_draw_date": "2026-12-12",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 5.3125,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.25,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-14",
+                    "training_draw_count": 61,
+                    "training_end_date": "2026-11-07"
+                  },
+                  {
+                    "control_main_matches": 5.0625,
+                    "control_main_matches_max": 7,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.1875,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-21",
+                    "training_draw_count": 62,
+                    "training_end_date": "2026-11-14"
+                  },
+                  {
+                    "control_main_matches": 4.875,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-28",
+                    "training_draw_count": 63,
+                    "training_end_date": "2026-11-21"
+                  },
+                  {
+                    "control_main_matches": 4.9375,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 5,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-05",
+                    "training_draw_count": 64,
+                    "training_end_date": "2026-11-28"
+                  },
+                  {
+                    "control_main_matches": 4.5625,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 3,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-12",
+                    "training_draw_count": 65,
+                    "training_end_date": "2026-12-05"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.07609,
+                    "upper": 0.53397
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.22826,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 46,
+                  "standard_error": 0.15536,
+                  "status": "not_proven"
+                },
+                "selected_wins": 7
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 4,
+            "package_index": 2,
+            "portfolio_line_offset": 6,
+            "seed_hash": "6614b88bbefd8df83012e15695310ec8fbb379ff98f69d320656672efe1c58ad",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-002-TattsLotto",
+          "valid_draw_count": 1,
+          "virtual_cost": 5.6
+        },
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                9,
+                19,
+                32,
+                35,
+                39,
+                40
+              ],
+              "main": [
+                9,
+                17,
+                20,
+                28,
+                31,
+                37
+              ]
+            },
+            {
+              "control_main": [
+                1,
+                7,
+                13,
+                17,
+                21,
+                38
+              ],
+              "main": [
+                6,
+                18,
+                21,
+                23,
+                35,
+                39
+              ]
+            },
+            {
+              "control_main": [
+                4,
+                12,
+                14,
+                15,
+                26,
+                31
+              ],
+              "main": [
+                5,
+                16,
+                25,
+                27,
+                29,
+                40
+              ]
+            },
+            {
+              "control_main": [
+                15,
+                34,
+                37,
+                38,
+                41,
+                42
+              ],
+              "main": [
+                6,
+                9,
+                15,
+                24,
+                44,
+                45
+              ]
+            },
+            {
+              "control_main": [
+                22,
+                25,
+                27,
+                29,
+                34,
+                35
+              ],
+              "main": [
+                8,
+                11,
+                24,
+                31,
+                35,
+                38
+              ]
+            },
+            {
+              "control_main": [
+                4,
+                11,
+                16,
+                17,
+                20,
+                22
+              ],
+              "main": [
+                6,
+                10,
+                17,
+                26,
+                36,
+                40
+              ]
+            }
+          ],
+          "product_id": "TattsLotto",
+          "product_name": "Saturday Lotto",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                33,
+                32,
+                3,
+                10,
+                13
+              ],
+              "overdue_numbers": [
+                34,
+                37,
+                21,
+                12,
+                26
+              ],
+              "sum_range": {
+                "average": 136.2,
+                "max": 189,
+                "min": 56
+              },
+              "top_pairs": [
+                "17-33",
+                "2-13",
+                "13-31",
+                "31-40",
+                "10-32"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.6594,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.6775,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 66,
+            "history_end": "2026-12-12",
+            "history_start": "2025-09-13",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -3.5,
+                  "upper": 0.1
+                },
+                "control_matches": 219,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 10,
+                "evaluated_lines": 264,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -7.37,
+                    "upper": 1.885
+                  },
+                  "control_return_amount": 60.7,
+                  "evaluated_draws": 10,
+                  "evaluated_lines": 264,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -2.125,
+                  "model_weight": 0.1,
+                  "reason": "needs 20 paired observations",
+                  "return_delta": -21.25,
+                  "sample_count": 10,
+                  "selected_return_amount": 39.45,
+                  "standard_error": 2.55207,
+                  "status": "collecting"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.5,
+                    "upper": 0.1
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": -1.8,
+                  "model_weight": 0.75,
+                  "reason": "needs 20 paired observations",
+                  "sample_count": 10,
+                  "standard_error": 0.96379,
+                  "status": "collecting"
+                },
+                "mean_match_delta": -1.8,
+                "model_weight": 0.1,
+                "reason": "financial_return is the stricter live-control gate; matches: needs 20 paired observations; returns: needs 20 paired observations",
+                "sample_count": 10,
+                "selected_matches": 201,
+                "standard_error": 0.96379,
+                "status": "collecting"
+              },
+              "model_weight": 0.1,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.1,
+                "retained_draw_count": 66,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 6.875,
+                "evaluated_control_lines": 4416,
+                "evaluated_lines": 276,
+                "first_target_draw_date": "2026-01-31",
+                "fold_count": 46,
+                "last_target_draw_date": "2026-12-12",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 5.3125,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.25,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-14",
+                    "training_draw_count": 61,
+                    "training_end_date": "2026-11-07"
+                  },
+                  {
+                    "control_main_matches": 5.0625,
+                    "control_main_matches_max": 7,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.1875,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-21",
+                    "training_draw_count": 62,
+                    "training_end_date": "2026-11-14"
+                  },
+                  {
+                    "control_main_matches": 4.875,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-28",
+                    "training_draw_count": 63,
+                    "training_end_date": "2026-11-21"
+                  },
+                  {
+                    "control_main_matches": 4.9375,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 5,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-05",
+                    "training_draw_count": 64,
+                    "training_end_date": "2026-11-28"
+                  },
+                  {
+                    "control_main_matches": 4.5625,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 3,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-12",
+                    "training_draw_count": 65,
+                    "training_end_date": "2026-12-05"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.07609,
+                    "upper": 0.53397
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.22826,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 46,
+                  "standard_error": 0.15536,
+                  "status": "not_proven"
+                },
+                "selected_wins": 7
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 4,
+            "package_index": 3,
+            "portfolio_line_offset": 12,
+            "seed_hash": "6614b88bbefd8df83012e15695310ec8fbb379ff98f69d320656672efe1c58ad",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-003-TattsLotto",
+          "valid_draw_count": 1,
+          "virtual_cost": 5.6
+        },
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                2,
+                5,
+                18,
+                22,
+                26,
+                32
+              ],
+              "main": [
+                14,
+                16,
+                22,
+                23,
+                28,
+                43
+              ]
+            },
+            {
+              "control_main": [
+                2,
+                13,
+                24,
+                25,
+                43,
+                45
+              ],
+              "main": [
+                2,
+                7,
+                9,
+                33,
+                36,
+                39
+              ]
+            },
+            {
+              "control_main": [
+                3,
+                26,
+                27,
+                28,
+                35,
+                40
+              ],
+              "main": [
+                3,
+                10,
+                12,
+                21,
+                24,
+                37
+              ]
+            },
+            {
+              "control_main": [
+                2,
+                5,
+                16,
+                25,
+                28,
+                36
+              ],
+              "main": [
+                5,
+                18,
+                22,
+                26,
+                32,
+                33
+              ]
+            },
+            {
+              "control_main": [
+                21,
+                25,
+                26,
+                33,
+                40,
+                43
+              ],
+              "main": [
+                4,
+                6,
+                16,
+                32,
+                33,
+                43
+              ]
+            },
+            {
+              "control_main": [
+                10,
+                12,
+                29,
+                32,
+                35,
+                42
+              ],
+              "main": [
+                10,
+                11,
+                17,
+                25,
+                33,
+                38
+              ]
+            }
+          ],
+          "product_id": "TattsLotto",
+          "product_name": "Saturday Lotto",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                33,
+                32,
+                3,
+                10,
+                13
+              ],
+              "overdue_numbers": [
+                34,
+                37,
+                21,
+                12,
+                26
+              ],
+              "sum_range": {
+                "average": 136.2,
+                "max": 189,
+                "min": 56
+              },
+              "top_pairs": [
+                "17-33",
+                "2-13",
+                "13-31",
+                "31-40",
+                "10-32"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.6594,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.6775,
+              "candidate_attempts": 1920,
+              "candidate_count": 1920,
+              "covered_draws_per_line": 1,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 24,
+              "enforced_max_main_overlap": 3,
+              "line_count": 24,
+              "max_pairwise_main_overlap": 2,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 480,
+              "unique_line_count": 24,
+              "unique_three_number_subsets": 480
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 66,
+            "history_end": "2026-12-12",
+            "history_start": "2025-09-13",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -3.5,
+                  "upper": 0.1
+                },
+                "control_matches": 219,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 10,
+                "evaluated_lines": 264,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -7.37,
+                    "upper": 1.885
+                  },
+                  "control_return_amount": 60.7,
+                  "evaluated_draws": 10,
+                  "evaluated_lines": 264,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -2.125,
+                  "model_weight": 0.1,
+                  "reason": "needs 20 paired observations",
+                  "return_delta": -21.25,
+                  "sample_count": 10,
+                  "selected_return_amount": 39.45,
+                  "standard_error": 2.55207,
+                  "status": "collecting"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.5,
+                    "upper": 0.1
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": -1.8,
+                  "model_weight": 0.75,
+                  "reason": "needs 20 paired observations",
+                  "sample_count": 10,
+                  "standard_error": 0.96379,
+                  "status": "collecting"
+                },
+                "mean_match_delta": -1.8,
+                "model_weight": 0.1,
+                "reason": "financial_return is the stricter live-control gate; matches: needs 20 paired observations; returns: needs 20 paired observations",
+                "sample_count": 10,
+                "selected_matches": 201,
+                "standard_error": 0.96379,
+                "status": "collecting"
+              },
+              "model_weight": 0.1,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.1,
+                "retained_draw_count": 66,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 6.875,
+                "evaluated_control_lines": 4416,
+                "evaluated_lines": 276,
+                "first_target_draw_date": "2026-01-31",
+                "fold_count": 46,
+                "last_target_draw_date": "2026-12-12",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 5.3125,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.25,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-14",
+                    "training_draw_count": 61,
+                    "training_end_date": "2026-11-07"
+                  },
+                  {
+                    "control_main_matches": 5.0625,
+                    "control_main_matches_max": 7,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.1875,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-21",
+                    "training_draw_count": 62,
+                    "training_end_date": "2026-11-14"
+                  },
+                  {
+                    "control_main_matches": 4.875,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-11-28",
+                    "training_draw_count": 63,
+                    "training_end_date": "2026-11-21"
+                  },
+                  {
+                    "control_main_matches": 4.9375,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 4,
+                    "control_wins": 0.125,
+                    "selected_main_matches": 5,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-05",
+                    "training_draw_count": 64,
+                    "training_end_date": "2026-11-28"
+                  },
+                  {
+                    "control_main_matches": 4.5625,
+                    "control_main_matches_max": 6,
+                    "control_main_matches_min": 3,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 6,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-12",
+                    "training_draw_count": 65,
+                    "training_end_date": "2026-12-05"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.07609,
+                    "upper": 0.53397
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.22826,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 46,
+                  "standard_error": 0.15536,
+                  "status": "not_proven"
+                },
+                "selected_wins": 7
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 4,
+            "package_index": 4,
+            "portfolio_line_offset": 18,
+            "seed_hash": "6614b88bbefd8df83012e15695310ec8fbb379ff98f69d320656672efe1c58ad",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-004-TattsLotto",
+          "valid_draw_count": 1,
+          "virtual_cost": 5.6
+        },
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                12,
+                19,
+                20,
+                23,
+                27,
+                31,
+                43
+              ],
+              "main": [
+                1,
+                5,
+                18,
+                25,
+                27,
+                41,
+                42
+              ]
+            },
+            {
+              "control_main": [
+                5,
+                7,
+                17,
+                25,
+                32,
+                35,
+                36
+              ],
+              "main": [
+                6,
+                13,
+                20,
+                22,
+                29,
+                32,
+                37
+              ]
+            }
+          ],
+          "product_id": "SetForLife",
+          "product_name": "Set for Life",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                27,
+                24,
+                22,
+                7,
+                36
+              ],
+              "overdue_numbers": [
+                31,
+                13,
+                10,
+                8,
+                12
+              ],
+              "sum_range": {
+                "average": 159.36,
+                "max": 248,
+                "min": 72
+              },
+              "top_pairs": [
+                "13-25",
+                "14-18",
+                "8-24",
+                "24-26",
+                "18-27"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.0,
+              "candidate_attempts": 400,
+              "candidate_count": 400,
+              "covered_draws_per_line": 7,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 28,
+              "enforced_max_main_overlap": 3,
+              "line_count": 4,
+              "max_pairwise_main_overlap": 0,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 140,
+              "unique_line_count": 4,
+              "unique_three_number_subsets": 140
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.0,
+              "candidate_attempts": 400,
+              "candidate_count": 400,
+              "covered_draws_per_line": 7,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 28,
+              "enforced_max_main_overlap": 3,
+              "line_count": 4,
+              "max_pairwise_main_overlap": 0,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 140,
+              "unique_line_count": 4,
+              "unique_three_number_subsets": 140
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 200,
+            "history_end": "2026-12-18",
+            "history_start": "2026-06-02",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -0.67586,
+                  "upper": 1.18621
+                },
+                "control_matches": 8246,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 145,
+                "evaluated_lines": 7420,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.39143,
+                    "upper": 2.06041
+                  },
+                  "control_return_amount": 1767.2,
+                  "evaluated_draws": 145,
+                  "evaluated_lines": 7420,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -0.72241,
+                  "model_weight": 0.05,
+                  "reason": "historical weighting trails controls but the result is not conclusive",
+                  "return_delta": -104.75,
+                  "sample_count": 145,
+                  "selected_return_amount": 1662.45,
+                  "standard_error": 1.39606,
+                  "status": "weakened"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.67586,
+                    "upper": 1.18621
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.25517,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 145,
+                  "standard_error": 0.48845,
+                  "status": "not_proven"
+                },
+                "mean_match_delta": 0.25517,
+                "model_weight": 0.05,
+                "reason": "financial_return is the stricter live-control gate; matches: historical weighting has not established an out-of-sample advantage; returns: historical weighting trails controls but the result is not conclusive",
+                "sample_count": 145,
+                "selected_matches": 8283,
+                "standard_error": 0.48845,
+                "status": "weakened"
+              },
+              "model_weight": 0.05,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.05,
+                "retained_draw_count": 200,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 2.6875,
+                "evaluated_control_lines": 1920,
+                "evaluated_lines": 120,
+                "first_target_draw_date": "2026-10-20",
+                "fold_count": 60,
+                "last_target_draw_date": "2026-12-18",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 2.5625,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 0,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 3,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-14",
+                    "training_draw_count": 195,
+                    "training_end_date": "2026-12-13"
+                  },
+                  {
+                    "control_main_matches": 1.75,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 3,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-15",
+                    "training_draw_count": 196,
+                    "training_end_date": "2026-12-14"
+                  },
+                  {
+                    "control_main_matches": 2.8125,
+                    "control_main_matches_max": 5,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-16",
+                    "training_draw_count": 197,
+                    "training_end_date": "2026-12-15"
+                  },
+                  {
+                    "control_main_matches": 2.1875,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 2,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-17",
+                    "training_draw_count": 198,
+                    "training_end_date": "2026-12-16"
+                  },
+                  {
+                    "control_main_matches": 2.125,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 1,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-18",
+                    "training_draw_count": 199,
+                    "training_end_date": "2026-12-17"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.15521,
+                    "upper": 0.39901
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.11667,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 60,
+                  "standard_error": 0.14455,
+                  "status": "not_proven"
+                },
+                "selected_wins": 2
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 2,
+            "package_index": 1,
+            "portfolio_line_offset": 0,
+            "seed_hash": "0e1f23f5a9cb078897b824e4b2bf11d9458f8e62ddfc553cda10fda3a58cf0a9",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-005-SetForLife",
+          "valid_draw_count": 7,
+          "virtual_cost": 10.0
+        },
+        {
+          "control_return_amount": 0.0,
+          "draw_date": "2026-12-19",
+          "draw_dates": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21",
+            "2026-12-22",
+            "2026-12-23",
+            "2026-12-24",
+            "2026-12-25"
+          ],
+          "draw_number": null,
+          "lines": [
+            {
+              "control_main": [
+                3,
+                15,
+                29,
+                30,
+                38,
+                40,
+                44
+              ],
+              "main": [
+                9,
+                15,
+                16,
+                21,
+                30,
+                31,
+                33
+              ]
+            },
+            {
+              "control_main": [
+                8,
+                13,
+                18,
+                22,
+                26,
+                33,
+                37
+              ],
+              "main": [
+                3,
+                12,
+                23,
+                26,
+                28,
+                36,
+                40
+              ]
+            }
+          ],
+          "product_id": "SetForLife",
+          "product_name": "Set for Life",
+          "purchase_date": "2026-12-19",
+          "return_amount": 0.0,
+          "selection_strategy": {
+            "algorithm_version": "odds-gated-coverage-v6",
+            "analysis_snapshot": {
+              "hot_numbers": [
+                27,
+                24,
+                22,
+                7,
+                36
+              ],
+              "overdue_numbers": [
+                31,
+                13,
+                10,
+                8,
+                12
+              ],
+              "sum_range": {
+                "average": 159.36,
+                "max": 248,
+                "min": 72
+              },
+              "top_pairs": [
+                "13-25",
+                "14-18",
+                "8-24",
+                "24-26",
+                "18-27"
+              ]
+            },
+            "control_coverage": {
+              "average_pairwise_main_overlap": 0.0,
+              "candidate_attempts": 400,
+              "candidate_count": 400,
+              "covered_draws_per_line": 7,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 28,
+              "enforced_max_main_overlap": 3,
+              "line_count": 4,
+              "max_pairwise_main_overlap": 0,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 140,
+              "unique_line_count": 4,
+              "unique_three_number_subsets": 140
+            },
+            "coverage": {
+              "average_pairwise_main_overlap": 0.0,
+              "candidate_attempts": 400,
+              "candidate_count": 400,
+              "covered_draws_per_line": 7,
+              "duplicate_line_count": 0,
+              "effective_line_draw_exposures": 28,
+              "enforced_max_main_overlap": 3,
+              "line_count": 4,
+              "max_pairwise_main_overlap": 0,
+              "preferred_max_main_overlap": 2,
+              "repeated_three_number_subsets": 0,
+              "selection_overlap_limit_used": 2,
+              "total_three_number_subsets": 140,
+              "unique_line_count": 4,
+              "unique_three_number_subsets": 140
+            },
+            "features": [
+              "overall-frequency",
+              "recent-frequency",
+              "recency-gap",
+              "pair-co-occurrence",
+              "sum-range-shape",
+              "odd-even-balance",
+              "decade-coverage",
+              "hard-cross-line-overlap-limit",
+              "whole-product-portfolio-deduplication",
+              "historical-line-deduplication",
+              "equally-diversified-uniform-control-line",
+              "rolling-origin-out-of-sample-gate"
+            ],
+            "history_draw_count": 200,
+            "history_end": "2026-12-18",
+            "history_start": "2026-06-02",
+            "learning": {
+              "gate": "min(walk-forward recommendation, live-control recommendation, persisted learnings.md recommendation)",
+              "live_control": {
+                "bootstrap_resamples": 4000,
+                "confidence_95": {
+                  "lower": -0.67586,
+                  "upper": 1.18621
+                },
+                "control_matches": 8246,
+                "controlling_gate": "financial_return",
+                "evaluated_draws": 145,
+                "evaluated_lines": 7420,
+                "financial_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -3.39143,
+                    "upper": 2.06041
+                  },
+                  "control_return_amount": 1767.2,
+                  "evaluated_draws": 145,
+                  "evaluated_lines": 7420,
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_return_delta": -0.72241,
+                  "model_weight": 0.05,
+                  "reason": "historical weighting trails controls but the result is not conclusive",
+                  "return_delta": -104.75,
+                  "sample_count": 145,
+                  "selected_return_amount": 1662.45,
+                  "standard_error": 1.39606,
+                  "status": "weakened"
+                },
+                "interval_method": "deterministic-paired-bootstrap-percentile",
+                "match_performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.67586,
+                    "upper": 1.18621
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.25517,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 145,
+                  "standard_error": 0.48845,
+                  "status": "not_proven"
+                },
+                "mean_match_delta": 0.25517,
+                "model_weight": 0.05,
+                "reason": "financial_return is the stricter live-control gate; matches: historical weighting has not established an out-of-sample advantage; returns: historical weighting trails controls but the result is not conclusive",
+                "sample_count": 145,
+                "selected_matches": 8283,
+                "standard_error": 0.48845,
+                "status": "weakened"
+              },
+              "model_weight": 0.05,
+              "persisted_learning": {
+                "applied": true,
+                "generated_at": "2026-12-19T06:00:57.253432+00:00",
+                "path": "/opt/data/projects/lott-lab/learnings.md",
+                "recommended_model_weight_cap": 0.05,
+                "retained_draw_count": 200,
+                "snapshot_hash": "5164e5f215d85afaf65180d95f9a5d48d3dbe83ce5e487dad11d6ac54ccde978"
+              },
+              "status": "historical-weighting-bounded",
+              "walk_forward": {
+                "control_replicates_per_fold": 16,
+                "control_wins": 2.6875,
+                "evaluated_control_lines": 1920,
+                "evaluated_lines": 120,
+                "first_target_draw_date": "2026-10-20",
+                "fold_count": 60,
+                "last_target_draw_date": "2026-12-18",
+                "latest_fold_audit": [
+                  {
+                    "control_main_matches": 2.5625,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 0,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 3,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-14",
+                    "training_draw_count": 195,
+                    "training_end_date": "2026-12-13"
+                  },
+                  {
+                    "control_main_matches": 1.75,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 3,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-15",
+                    "training_draw_count": 196,
+                    "training_end_date": "2026-12-14"
+                  },
+                  {
+                    "control_main_matches": 2.8125,
+                    "control_main_matches_max": 5,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0625,
+                    "selected_main_matches": 4,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-16",
+                    "training_draw_count": 197,
+                    "training_end_date": "2026-12-15"
+                  },
+                  {
+                    "control_main_matches": 2.1875,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 2,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-17",
+                    "training_draw_count": 198,
+                    "training_end_date": "2026-12-16"
+                  },
+                  {
+                    "control_main_matches": 2.125,
+                    "control_main_matches_max": 4,
+                    "control_main_matches_min": 1,
+                    "control_wins": 0.0,
+                    "selected_main_matches": 1,
+                    "selected_wins": 0,
+                    "target_draw_date": "2026-12-18",
+                    "training_draw_count": 199,
+                    "training_end_date": "2026-12-17"
+                  }
+                ],
+                "leakage_policy": "Each target draw is excluded from its training prefix.",
+                "maximum_folds": 60,
+                "method": "rolling-origin-next-draw-repeated-uniform-controls",
+                "minimum_training_draws": 20,
+                "performance": {
+                  "bootstrap_resamples": 4000,
+                  "confidence_95": {
+                    "lower": -0.15521,
+                    "upper": 0.39901
+                  },
+                  "interval_method": "deterministic-paired-bootstrap-percentile",
+                  "mean_match_delta": 0.11667,
+                  "model_weight": 0.25,
+                  "reason": "historical weighting has not established an out-of-sample advantage",
+                  "sample_count": 60,
+                  "standard_error": 0.14455,
+                  "status": "not_proven"
+                },
+                "selected_wins": 2
+              }
+            },
+            "method": "history-weighted-diversified-coverage",
+            "package_count": 2,
+            "package_index": 2,
+            "portfolio_line_offset": 2,
+            "seed_hash": "0e1f23f5a9cb078897b824e4b2bf11d9458f8e62ddfc553cda10fda3a58cf0a9",
+            "truth": "This is an auditable coverage experiment. Historical draws do not make an independent lottery draw predictable."
+          },
+          "settled_draws": [],
+          "status": "active",
+          "ticket_id": "2026-12-19-006-SetForLife",
+          "valid_draw_count": 7,
+          "virtual_cost": 10.0
+        }
+      ],
+      "unspent": 7.6
     }
   ],
   "settings": {
