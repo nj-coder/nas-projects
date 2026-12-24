@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T15:03:14+1100",
+  "last_updated": "2026-12-25T06:03:07+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -15,9 +15,9 @@
           "current_base_price": 6.5,
           "fulfillment_cost": 0,
           "current_total_price": 6.5,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 6.5,
-          "last_available_date": "2026-12-24"
+          "last_available_date": "2026-12-25"
         },
         {
           "source_id": "woolworths",
@@ -953,6 +953,11 @@
         },
         {
           "date": "2026-12-24",
+          "coles": 6.5,
+          "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-25",
           "coles": 6.5,
           "woolworths": 8.5
         }
@@ -2187,6 +2192,12 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 235.0
+        },
+        {
+          "date": "2026-12-25",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 235.0
         }
       ]
     },
@@ -2960,6 +2971,10 @@
         {
           "date": "2026-12-24",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-25",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -2976,7 +2991,7 @@
           "current_base_price": 6.9,
           "fulfillment_cost": 0,
           "current_total_price": 6.9,
-          "status": "unknown",
+          "status": "unavailable",
           "last_known_price": 6.9,
           "last_available_date": "2026-12-24"
         },
@@ -3724,6 +3739,11 @@
           "date": "2026-12-24",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-25",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -4057,6 +4077,10 @@
         },
         {
           "date": "2026-12-24",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-25",
           "milkcan": 749.0
         }
       ]
