@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T15:02:25+1100",
+  "last_updated": "2026-12-26T06:02:58+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -17,7 +17,7 @@
           "current_total_price": 6.5,
           "status": "available",
           "last_known_price": 6.5,
-          "last_available_date": "2026-12-25"
+          "last_available_date": "2026-12-26"
         },
         {
           "source_id": "woolworths",
@@ -960,6 +960,11 @@
           "date": "2026-12-25",
           "coles": 6.5,
           "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-26",
+          "coles": 6.5,
+          "woolworths": 8.5
         }
       ]
     },
@@ -989,7 +994,7 @@
           "current_base_price": 189.0,
           "fulfillment_cost": 15.0,
           "current_total_price": 204.0,
-          "status": "available",
+          "status": "unknown",
           "last_known_price": 204.0,
           "last_available_date": "2026-12-25"
         },
@@ -998,12 +1003,12 @@
           "source_name": "Toypark",
           "product_url": "https://www.toypark.com.au/products/toypark-convertible-learning-tower",
           "fulfillment_type": "delivery",
-          "current_base_price": 235.0,
+          "current_base_price": 199.75,
           "fulfillment_cost": 0,
-          "current_total_price": 235.0,
+          "current_total_price": 199.75,
           "status": "available",
-          "last_known_price": 235.0,
-          "last_available_date": "2026-12-25"
+          "last_known_price": 199.75,
+          "last_available_date": "2026-12-26"
         }
       ],
       "price_history": [
@@ -2198,6 +2203,12 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 235.0
+        },
+        {
+          "date": "2026-12-26",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 199.75
         }
       ]
     },
@@ -2975,6 +2986,10 @@
         {
           "date": "2026-12-25",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-26",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -2991,9 +3006,9 @@
           "current_base_price": 6.9,
           "fulfillment_cost": 0,
           "current_total_price": 6.9,
-          "status": "unavailable",
+          "status": "available",
           "last_known_price": 6.9,
-          "last_available_date": "2026-12-24"
+          "last_available_date": "2026-12-26"
         },
         {
           "source_id": "woolworths",
@@ -3744,6 +3759,11 @@
           "date": "2026-12-25",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-26",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -3759,7 +3779,7 @@
           "fulfillment_type": "delivery",
           "current_base_price": 749.0,
           "fulfillment_cost": 0,
-          "status": "available",
+          "status": "unknown",
           "current_total_price": 749.0,
           "last_known_price": 749.0,
           "last_available_date": "2026-12-25"
@@ -4081,6 +4101,10 @@
         },
         {
           "date": "2026-12-25",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-26",
           "milkcan": 749.0
         }
       ]
