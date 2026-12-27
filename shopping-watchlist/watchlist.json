@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:03:48+1100",
+  "last_updated": "2026-12-28T06:03:34+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -17,7 +17,7 @@
           "current_total_price": 6.5,
           "status": "available",
           "last_known_price": 6.5,
-          "last_available_date": "2026-12-27"
+          "last_available_date": "2026-12-28"
         },
         {
           "source_id": "woolworths",
@@ -968,6 +968,11 @@
         },
         {
           "date": "2026-12-27",
+          "coles": 6.5,
+          "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-28",
           "coles": 6.5,
           "woolworths": 8.5
         }
@@ -2220,6 +2225,12 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 199.75
+        },
+        {
+          "date": "2026-12-28",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 199.75
         }
       ]
     },
@@ -3005,6 +3016,10 @@
         {
           "date": "2026-12-27",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-28",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -3023,7 +3038,7 @@
           "current_total_price": 6.9,
           "status": "available",
           "last_known_price": 6.9,
-          "last_available_date": "2026-12-27"
+          "last_available_date": "2026-12-28"
         },
         {
           "source_id": "woolworths",
@@ -3784,6 +3799,11 @@
           "date": "2026-12-27",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-28",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -3799,7 +3819,7 @@
           "fulfillment_type": "delivery",
           "current_base_price": 749.0,
           "fulfillment_cost": 0,
-          "status": "available",
+          "status": "unknown",
           "current_total_price": 749.0,
           "last_known_price": 749.0,
           "last_available_date": "2026-12-27"
@@ -4129,6 +4149,10 @@
         },
         {
           "date": "2026-12-27",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-28",
           "milkcan": 749.0
         }
       ]
