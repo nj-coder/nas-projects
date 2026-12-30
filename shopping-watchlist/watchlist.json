@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T15:05:06+1100",
+  "last_updated": "2026-12-31T06:02:10+1100",
   "wishlist": [
     {
       "id": "the-laughing-cow-cheese-16-portions-256g",
@@ -12,12 +12,12 @@
           "source_name": "Coles",
           "product_url": "https://www.coles.com.au/product/the-laughing-cow-cheese-16-portions-256g-3275581",
           "fulfillment_type": "pickup",
-          "current_base_price": 6.5,
+          "current_base_price": 8.5,
           "fulfillment_cost": 0,
-          "current_total_price": 6.5,
-          "status": "unknown",
-          "last_known_price": 6.5,
-          "last_available_date": "2026-12-28"
+          "current_total_price": 8.5,
+          "status": "available",
+          "last_known_price": 8.5,
+          "last_available_date": "2026-12-31"
         },
         {
           "source_id": "woolworths",
@@ -980,6 +980,16 @@
           "date": "2026-12-29",
           "coles": 6.5,
           "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-30",
+          "coles": 8.5,
+          "woolworths": 8.5
+        },
+        {
+          "date": "2026-12-31",
+          "coles": 8.5,
+          "woolworths": 8.5
         }
       ]
     },
@@ -997,9 +1007,9 @@
           "current_base_price": 149.95,
           "fulfillment_cost": 0,
           "current_total_price": 149.95,
-          "status": "available",
+          "status": "unknown",
           "last_known_price": 149.95,
-          "last_available_date": "2026-12-29"
+          "last_available_date": "2026-12-30"
         },
         {
           "source_id": "thelittlebunny",
@@ -1009,9 +1019,9 @@
           "current_base_price": 189.0,
           "fulfillment_cost": 15.0,
           "current_total_price": 204.0,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 204.0,
-          "last_available_date": "2026-12-25"
+          "last_available_date": "2026-12-31"
         },
         {
           "source_id": "toypark",
@@ -2242,6 +2252,18 @@
           "sowood": 149.95,
           "thelittlebunny": 204.0,
           "toypark": 199.75
+        },
+        {
+          "date": "2026-12-30",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 199.75
+        },
+        {
+          "date": "2026-12-31",
+          "sowood": 149.95,
+          "thelittlebunny": 204.0,
+          "toypark": 199.75
         }
       ]
     },
@@ -3035,6 +3057,14 @@
         {
           "date": "2026-12-29",
           "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-30",
+          "fromourplace": 699.0
+        },
+        {
+          "date": "2026-12-31",
+          "fromourplace": 699.0
         }
       ]
     },
@@ -3051,9 +3081,9 @@
           "current_base_price": 6.9,
           "fulfillment_cost": 0,
           "current_total_price": 6.9,
-          "status": "unknown",
+          "status": "available",
           "last_known_price": 6.9,
-          "last_available_date": "2026-12-28"
+          "last_available_date": "2026-12-31"
         },
         {
           "source_id": "woolworths",
@@ -3824,6 +3854,16 @@
           "date": "2026-12-29",
           "coles": 6.9,
           "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-30",
+          "coles": 6.9,
+          "woolworths": 5.2
+        },
+        {
+          "date": "2026-12-31",
+          "coles": 6.9,
+          "woolworths": 5.2
         }
       ]
     },
@@ -3839,10 +3879,10 @@
           "fulfillment_type": "delivery",
           "current_base_price": 749.0,
           "fulfillment_cost": 0,
-          "status": "unknown",
+          "status": "available",
           "current_total_price": 749.0,
           "last_known_price": 749.0,
-          "last_available_date": "2026-12-29"
+          "last_available_date": "2026-12-31"
         }
       ],
       "date_added": "2026-10-08",
@@ -4177,6 +4217,14 @@
         },
         {
           "date": "2026-12-29",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-30",
+          "milkcan": 749.0
+        },
+        {
+          "date": "2026-12-31",
           "milkcan": 749.0
         }
       ]
